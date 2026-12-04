@@ -6,6 +6,8 @@ import { AppContext } from '../../context/AppContext'
 const CourseCard = ({ course }) => {
 
     const { currency, calculateRating } = useContext(AppContext)
+    console.log("Course Thumbnail:", course.courseThumbnail);
+console.log("Complete Course:", course);
 
     return (
         <Link onClick={() => scrollTo(0, 0)} to={'/course/' + course._id} className="border border-gray-500/30 pb-6 overflow-hidden rounded-lg">
