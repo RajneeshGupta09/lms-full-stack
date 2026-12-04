@@ -7,7 +7,7 @@ import { AppContext } from '../../context/AppContext';
 import { toast } from 'react-toastify';
 import humanizeDuration from 'humanize-duration'
 import YouTube from 'react-youtube';
-import { useAuth } from '@clerk/clerk-react';
+import { useAuth } from "@clerk/react";
 import Loading from '../../components/student/Loading';
 
 const CourseDetails = () => {
